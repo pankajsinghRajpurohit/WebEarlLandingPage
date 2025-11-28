@@ -1,0 +1,15 @@
+.product-card:hover .card-overlay { opacity: 1; }
+.product-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.product-card .card-overlay {
+  opacity: 0;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.product-card:hover .card-overlay {
+  opacity: 1;
+}
